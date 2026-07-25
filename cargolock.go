@@ -44,6 +44,10 @@ type lockPackage struct {
 	Version  string `toml:"version"`
 	Source   string `toml:"source"`
 	Checksum string `toml:"checksum"`
+	// Dependencies are the lock's own resolution edges ("name",
+	// "name version", or "name version (source)") — the graph workspace
+	// mode walks to prune the lock (lockgraph.go).
+	Dependencies []string `toml:"dependencies"`
 }
 
 // cratesFromCargoLock returns the crates.io dependencies in Cargo.lock — every
