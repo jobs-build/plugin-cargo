@@ -4,5 +4,5 @@
 # into every emitted import. Bump together with the plugin.
 [[fetcher]]
 name   = "cargocrate"
-url    = "https://github.com/jobs-build/fetcher-cargocrate/archive/4f96aebca40939ef0374dafac33da8ed8e9c129c.tar.gz"
-sha256 = "6f7db2fb4c82db9351b43b64478bafe7709f215027de01a2ebd0f6201aaa995d"
+url    = "https://github.com/jobs-build/fetcher-cargocrate/archive/refs/tags/v0.1.0.tar.gz"
+sha256 = "689836f4d3addb908d8ae13322a5120fe12a09d872fd823df2ba878bc5415ba4"
